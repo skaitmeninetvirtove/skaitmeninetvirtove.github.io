@@ -23,6 +23,7 @@ nav .brand{font-size:1.15rem;margin-right:auto;display:inline-flex;align-items:c
 .section h2{font-size:2.2rem;margin:8px 0}
 .section h3{margin:26px 0 8px}
 .section a{color:#0369a1}
+.section a.button{color:#fff}
 .search{display:grid;gap:6px;font-weight:700}
 .search input{padding:13px 16px;border:2px solid #7dd3fc;border-radius:999px;min-width:280px;font-size:1rem;background:#fff;color:#10233b}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:30px}
