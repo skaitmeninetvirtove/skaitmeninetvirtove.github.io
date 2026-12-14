@@ -1,0 +1,26 @@
+WINDOWS SAUGUMO PATIKRA
+
+Kaip paleisti:
+1. Išarchyvuokite visus failus į vieną aplanką.
+2. Dukart spustelėkite Paleisti-Saugumo-Patikra.bat.
+3. Palaukite, kol patikra baigsis.
+4. Perskaitykite išvadą lango apačioje.
+
+Ką skriptas patikrina:
+- Windows Defender ir apsaugą realiuoju laiku;
+- antivirusinių bazių amžių ir paskutinį greitąjį skenavimą;
+- ugniasienės profilius;
+- BitLocker disko šifravimą;
+- Secure Boot ir TPM;
+- UAC, nuotolinį darbalaukį, senąjį SMB1 protokolą ir svečio paskyrą;
+- laukiančius Windows atnaujinimus;
+- automatiškai pasileidžiančias programas;
+- suplanuotas užduotis ir automatiškai veikiančias paslaugas.
+
+Svarbu:
+- Skriptas nieko neįdiegia, neištrina ir nekeičia nustatymų.
+- Administratoriaus teisių paprastai nereikia, bet be jų kai kurie duomenys gali būti nepateikti.
+- Ataskaita išsaugoma aplanke Ataskaitos.
+- Vartotojo vardas ir profilis ataskaitoje paslepiami.
+- Įtartinas automatinio paleidimo įrašas dar nereiškia, kad programa kenkėjiška.
+- Ši patikra nėra antivirusinis skenavimas.
