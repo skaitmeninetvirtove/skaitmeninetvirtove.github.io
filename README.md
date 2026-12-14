@@ -27,7 +27,6 @@ pastebėję netikslumą praneškite el. paštu stvirtove@gmail.com.
 - Interneto diagnostika
 - Disko vietos ieškiklis
 - Kompiuterio aprašas
-- Atsarginių kopijų skriptas
 
 Kiekvieno įrankio versija 1.0, paskelbta 2026-12-13. Atsisiuntimo mygtukai,
 aprašymai ir SHA256 kontrolinės sumos yra svetainės pagrindiniame puslapyje.
@@ -35,10 +34,7 @@ Skriptų tekstus prieš atsisiunčiant galima peržiūrėti aplanke `source/`.
 
 ## Saugumas ir privatumas
 
-Patikros skriptai nieko neįdiegia ir nekeičia. Atsarginių kopijų skriptas yra
-vienintelis, kuris kopijuoja failus, ir tai daro tik po patvirtinimo, nieko
-neištrindamas. Prieš pradėdami ypač atidžiai patikrinkite šaltinio ir
-paskirties aplankus.
+Patikros skriptai nieko neįdiegia ir nekeičia.
 
 Prieš paleisdami galite peržiūrėti `.ps1` failą su Notepad arba svetainėje.
 ZIP failų SHA256 kontrolinės sumos pateiktos faile `checksums.txt` ir
