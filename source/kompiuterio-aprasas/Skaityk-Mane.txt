@@ -1,0 +1,26 @@
+KOMPIUTERIO APRAŠAS
+
+Kaip paleisti:
+1. Išarchyvuokite visus failus į vieną aplanką.
+2. Dukart spustelėkite Paleisti-Kompiuterio-Aprasa.bat.
+3. Palaukite, kol ataskaita bus sukurta.
+4. Jei norite, patvirtinkite HTML ataskaitos atidarymą naršyklėje.
+
+Ką ataskaita parodo:
+- kompiuterio gamintoją ir modelį;
+- Windows versiją ir BIOS informaciją;
+- procesorių ir atminties modulius;
+- vaizdo plokštes ir ekranų raišką;
+- diskus ir jų laisvą vietą;
+- tinklo adapterius;
+- bateriją;
+- įdiegtas programas ir jų versijas;
+- automatiškai pasileidžiančias programas;
+- spausdintuvus.
+
+Svarbu:
+- Skriptas nieko neįdiegia, neištrina ir nekeičia nustatymų.
+- Administratoriaus teisių paprastai nereikia.
+- Ataskaitos išsaugomos aplanke Ataskaitos HTML ir teksto formatais.
+- Serijos numeriai, vartotojo vardas, kompiuterio pavadinimas, MAC ir IP adresai paslepiami.
+- Prieš siunčiant ataskaitą kitiems vis tiek verta ją peržiūrėti.
