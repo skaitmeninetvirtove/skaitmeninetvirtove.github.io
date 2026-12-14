@@ -10,12 +10,12 @@
 </head>
 <body>
 <header class="hero">
-  <nav><a class="brand" href="./"><img src="logo.png" alt=""> Skaitmeninė tvirtovė</a><a href="#irankiai">Įrankiai</a><a href="#kaip-naudoti">Kaip naudoti</a><a href="#saugumas">Saugumas</a><a href="#apie">Apie</a></nav>
+  <nav><a class="brand" href="./"><img src="logo.png" alt=""> Skaitmeninė tvirtovė</a><a href="#irankiai">Įrankiai</a></nav>
   <div class="hero-inner">
     <p class="eyebrow">Paprasti Windows įrankiai lietuviškai</p>
     <h1>Pasitikrinkite kompiuterį vienu paleidimu</h1>
     <p class="lead">Nemokami skriptai, kurie padeda suprasti, ar kompiuteris atnaujintas, ar saugumo nustatymai tvarkingi, kodėl stringa internetas ir kas užima vietą diske.</p>
-    <div class="hero-actions"><a class="button primary" href="#irankiai">Peržiūrėti įrankius</a><a class="button ghost" href="#kaip-naudoti">Kaip paleisti?</a></div>
+    <div class="hero-actions"><a class="button primary" href="#irankiai">Peržiūrėti įrankius</a></div>
     <p class="trust">Patikros skriptai nieko neįdiegia ir nekeičia. Prieš atsisiųsdami galite peržiūrėti kiekvieno skripto tekstą.</p>
   </div>
 </header>
@@ -92,64 +92,6 @@
     </article>
     </div>
     <p id="empty" class="empty" hidden>Tokio įrankio nerasta. Pabandykite kitą žodį.</p>
-  </section>
-
-  <section id="kaip-naudoti" class="section panel">
-    <p class="eyebrow">Pamokymas</p><h2>Kaip paleisti skriptą?</h2>
-    <ol>
-      <li>Atsisiųskite pasirinkto įrankio ZIP failą.</li>
-      <li>Išarchyvuokite visus failus į vieną aplanką.</li>
-      <li>Dukart spustelėkite failą, kurio pavadinimas prasideda žodžiu <strong>Paleisti</strong>.</li>
-      <li>Palaukite, kol patikra baigsis, ir perskaitykite išvadą.</li>
-    </ol>
-    <p>Administratoriaus teisių daugumai patikrų nereikia. Prieš paleisdami galite atidaryti <code>.ps1</code> failą su Notepad ir peržiūrėti visą tekstą, o dar prieš atsisiųsdami skripto tekstą rasite prie kiekvieno įrankio kortelės.</p>
-    <h3>Kaip patikrinti SHA256 kontrolinę sumą?</h3>
-    <p>Atsisiuntę ZIP failą, atidarykite PowerShell tame aplanke, kuriame yra failas, ir įveskite komandą, pakeisdami failo pavadinimą savuoju:</p>
-    <p><code class="command">Get-FileHash .\Atnaujinimu-Patikra.zip -Algorithm SHA256</code></p>
-    <p>Palyginkite rodomą <code>Hash</code> reikšmę su suma, nurodyta prie įrankio šioje svetainėje arba faile <a href="checksums.txt">checksums.txt</a>. Didžiosios ir mažosios raidės reikšmės neturi. Jei sumos nesutampa, failo nepaleiskite.</p>
-    <p>Svarbu suprasti: sutampanti suma įrodo tik tai, kad jūsų atsisiųstas failas atitinka šioje svetainėje paskelbtą failą. Pati savaime ji neįrodo, kad failas saugus, todėl verta ir peržiūrėti skripto tekstą.</p>
-    <h3>Jei Windows parodo įspėjimą</h3>
-    <p>Windows arba SmartScreen gali perspėti, kad failas atsisiųstas iš interneto ir jo leidėjas nežinomas. Tokiu atveju sustokite ir neskubėkite spausti. Pirmiausia patikrinkite, ar failą atsisiuntėte iš šios svetainės adreso <code>skaitmeninetvirtove.github.io</code>, ir ar jo SHA256 suma sutampa. Jei adresas ar suma kelia abejonių, failo nepaleiskite, jį ištrinkite. Tik įsitikinę, kad failas tikrai iš čia ir suma sutampa, galite rinktis tęsti, tačiau galutinis sprendimas visada lieka jūsų.</p>
-  </section>
-
-  <section id="saugumas" class="section panel warning">
-    <p class="eyebrow">Svarbu</p><h2>Saugus naudojimas</h2>
-    <ul>
-      <li>Skriptus atsisiųskite tik iš šios svetainės arba iš viešo projekto puslapio GitHub.</li>
-      <li>Prieš paleisdami peržiūrėkite skripto tekstą. Nuoroda į jį yra prie kiekvieno įrankio.</li>
-      <li>Patikros įrankiai nėra antivirusinė programa ir negarantuoja, kad kompiuteryje nėra kenkėjiškų programų.</li>
-      <li>Ataskaitas prieš siųsdami kitiems peržiūrėkite, ypač disko vietos ieškiklio ataskaitą su failų pavadinimais.</li>
-      <li>Niekada nesiųskite niekam savo slaptažodžių ar patvirtinimo kodų. Šis projektas jų niekada neprašo.</li>
-    </ul>
-  </section>
-
-  <section id="apie" class="section panel">
-    <p class="eyebrow">Apie projektą</p><h2>Kas yra Skaitmeninė tvirtovė?</h2>
-    <p>IT saugumas lietuviškai, paprastais žodžiais. Puslapį ir svetainę tvarkau pats.</p>
-    <p>Čia sudėti nemokami „Windows“ įrankiai kasdieniams kompiuterio patikrinimams.</p>
-    <p>Tai nėra „Meta“ ar „Microsoft“ puslapis. Slaptažodžių ir patvirtinimo kodų neprašau.</p>
-    <h3>Dirbtinio intelekto naudojimas</h3>
-    <p>Paveikslėlius kuriu su DI pagalba. Tekstams rengti taip pat naudoju DI, bet informaciją tikrinu pagal šaltinius. Klaidų vis tiek gali pasitaikyti.</p>
-  </section>
-
-  <section id="privatumas" class="section panel">
-    <p class="eyebrow">Privatumas ir atsakomybė</p><h2>Ką verta žinoti</h2>
-    <ul>
-      <li>Šioje svetainėje nėra paskyrų ir nereikia registruotis.</li>
-      <li>Įrankiai veikia jūsų kompiuteryje, o jų ataskaitos lieka jame. Prieš dalydamiesi ataskaita su kitais, ją peržiūrėkite.</li>
-      <li>Interneto diagnostika jungiasi prie tinklo tikrinimo adresų, kad patikrintų ryšį, o atnaujinimų patikra teiraujasi naujausių versijų. Kiti patikros įrankiai dirba vietoje.</li>
-      <li>Svetainė talpinama GitHub Pages, todėl GitHub gali tvarkyti techninius žurnalus pagal savo taisykles.</li>
-      <li>Įrankiai nėra antivirusinė programa ir pateikiami „kaip yra“ pagal <a href="LICENSE">MIT licenciją</a>, be jokių garantijų.</li>
-      <li>Jūs esate atsakingi už savo atsargines kopijas ir už sprendimą paleisti įrankį savo kompiuteryje.</li>
-    </ul>
-  </section>
-
-  <section id="pakeitimai" class="section panel">
-    <p class="eyebrow">Pakeitimų istorija</p><h2>Kas keitėsi?</h2>
-    <ul>
-      <li><strong>2026-12-13</strong> – pirmoji versija: septyni įrankiai ir svetainė.</li>
-      <li><strong>2026-12-14</strong> – atnaujinta svetainės informacija: aprašymas apie projektą, privatumo ir atsakomybės paaiškinimai, skriptų tekstų peržiūra prieš atsisiunčiant. Įrankių failai nepakeisti, jų SHA256 sumos liko tos pačios.</li>
-    </ul>
   </section>
 </main>
 <footer>
