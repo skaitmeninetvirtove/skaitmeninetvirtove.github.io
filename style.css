@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Segoe UI",Arial,sans-serif;color:#10233b;background:#eef4fb;line-height:1.55}
-.hero{background:radial-gradient(circle at 80% 10%,#0e7490 0,#123a6d 42%,#081c38 100%);color:#fff;padding:22px 24px 72px}
+.hero{background:radial-gradient(circle at 80% 10%,#0e7490 0,#123a6d 42%,#081c38 100%);color:#fff;padding:22px 24px}
 nav{max-width:1120px;margin:auto;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 nav a{color:#fff;text-decoration:none;font-weight:600}
 nav a:hover{text-decoration:underline}
@@ -49,4 +49,4 @@ code.command{display:block;overflow-wrap:anywhere;background:#0b2447;color:#e0f2
 .empty{text-align:center;font-weight:700;padding:30px}
 footer{text-align:center;padding:42px 24px;background:#081c38;color:#dbeafe}
 footer a{color:#7dd3fc}
-@media(max-width:640px){.hero{padding:18px 18px 52px}.hero-inner{margin-top:42px}.section{padding:44px 18px}.search,.search input{width:100%;min-width:0}}
+@media(max-width:640px){.hero{padding:18px}.hero-inner{margin-top:42px}.section{padding:44px 18px}.search,.search input{width:100%;min-width:0}}
