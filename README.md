@@ -4,7 +4,6 @@ Paprasti lietuviški Windows patikros ir pagalbos skriptai bei IT saugumo patari
 
 Svetainė: https://skaitmeninetvirtove.github.io/
 Facebook: https://www.facebook.com/skaitmeninetvirtove
-El. paštas: stvirtove@gmail.com
 
 ## Apie projektą
 
@@ -17,7 +16,7 @@ neprašau.
 
 Paveikslėlius kuriu su DI pagalba. Tekstams rengti taip pat naudoju DI, bet
 informaciją tikrinu pagal šaltinius. Klaidų vis tiek gali pasitaikyti, todėl
-pastebėję netikslumą praneškite el. paštu stvirtove@gmail.com.
+
 
 ## Įrankiai
 
@@ -54,7 +53,7 @@ paleisti įrankį.
 
 - 2026-12-13 – pirmoji versija: septyni įrankiai ir svetainė.
 - 2026-12-14 – atnaujinta svetainės informacija: aprašymas apie projektą,
-  kontaktai, privatumo ir atsakomybės paaiškinimai, skriptų tekstų peržiūra
+  privatumo ir atsakomybės paaiškinimai, skriptų tekstų peržiūra
   prieš atsisiunčiant. Įrankių failai nepakeisti, jų SHA256 sumos liko tos
   pačios.
 
