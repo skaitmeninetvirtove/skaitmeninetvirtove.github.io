@@ -1,0 +1,18 @@
+ATNAUJINIMŲ PATIKRA
+
+Kaip paleisti:
+1. Išarchyvuokite visus failus į tą patį aplanką.
+2. Dukart spustelėkite Paleisti-Patikra.bat.
+3. Palaukite, kol patikra baigsis. Windows Update patikra kartais gali užtrukti kelias minutes.
+
+Ką skriptas tikrina:
+- ar yra laukiančių Windows atnaujinimų;
+- ar kompiuteriui reikia perkrovimo;
+- ar Google Chrome versija yra naujausia stabili;
+- ar winget mato programų atnaujinimų.
+
+Svarbu:
+- Skriptas nieko neįdiegia ir nieko nekeičia.
+- Administratoriaus teisių paprastai nereikia.
+- Microsoft Store programų atnaujinimus kartais patikrinkite pačioje Microsoft Store programoje.
+- Jei Windows parodo įspėjimą apie nežinomą failą, pirmiausia įsitikinkite, kad failus gavote iš Muse ir jie nebuvo pakeisti.
