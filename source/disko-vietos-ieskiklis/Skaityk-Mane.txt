@@ -1,0 +1,25 @@
+DISKO VIETOS IEŠKIKLIS
+
+Kaip paleisti:
+1. Išarchyvuokite visus failus į vieną aplanką.
+2. Dukart spustelėkite Paleisti-Disko-Ieskikli.bat.
+3. Pasirinkite greitą patikrą arba viso sisteminio disko patikrą.
+4. Palaukite, kol patikra baigsis.
+5. Perskaitykite didžiausių aplankų ir failų sąrašus.
+
+Ką skriptas parodo:
+- diskų laisvą vietą;
+- didžiausius aplankus;
+- didžiausius failus;
+- daugiausia vietos užimančius failų tipus;
+- laikinųjų failų, Windows Update atsisiuntimų ir šiukšlinės dydį;
+- didelius sisteminius failus.
+
+Svarbu:
+- Skriptas nieko neištrina, neperkelia ir nekeičia.
+- Administratoriaus teisių paprastai nereikia.
+- Viso disko patikra gali užtrukti kelias minutes.
+- Kai kurie apsaugoti Windows aplankai gali būti praleisti.
+- Ataskaita išsaugoma aplanke Ataskaitos.
+- Ataskaitoje matomi failų pavadinimai, todėl prieš siunčiant ją kitiems peržiūrėkite.
+- Sisteminių failų rankiniu būdu netrinkite.
