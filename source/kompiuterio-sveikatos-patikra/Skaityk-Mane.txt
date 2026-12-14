@@ -1,0 +1,23 @@
+KOMPIUTERIO SVEIKATOS PATIKRA
+
+Kaip paleisti:
+1. Išarchyvuokite visus failus į vieną aplanką.
+2. Dukart spustelėkite Paleisti-Sveikatos-Patikra.bat.
+3. Palaukite, kol patikra baigsis.
+4. Perskaitykite išvadą lango apačioje.
+
+Ką skriptas parodo:
+- Windows versiją ir laiką nuo paskutinio perkrovimo;
+- procesoriaus modelį ir dabartinę apkrovą;
+- operatyviosios atminties naudojimą;
+- diskų laisvą vietą ir fizinę būseną;
+- baterijos įkrovą ir susidėvėjimą, jei kompiuteris pateikia šiuos duomenis;
+- temperatūras, jei Windows gali jas parodyti;
+- svarbiausias Windows klaidas per pastarąsias 7 dienas.
+
+Svarbu:
+- Skriptas nieko neįdiegia, neištrina ir nekeičia sistemos nustatymų.
+- Administratoriaus teisių paprastai nereikia.
+- Ataskaita išsaugoma aplanke Ataskaitos.
+- Ataskaitoje nėra kompiuterio pavadinimo, vartotojo vardo ar serijos numerių.
+- Kai kurie kompiuteriai nepateikia baterijos susidėvėjimo, disko patikimumo ar temperatūros duomenų. Tai nereiškia, kad kompiuteris sugedęs.
