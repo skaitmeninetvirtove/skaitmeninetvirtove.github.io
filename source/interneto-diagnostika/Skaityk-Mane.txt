@@ -1,0 +1,24 @@
+INTERNETO DIAGNOSTIKA
+
+Kaip paleisti:
+1. Išarchyvuokite visus failus į vieną aplanką.
+2. Dukart spustelėkite Paleisti-Interneto-Diagnostika.bat.
+3. Palaukite apie minutę, kol patikra baigsis.
+4. Perskaitykite išvadą lango apačioje.
+
+Ką skriptas patikrina:
+- tinklo adapterius, IP adresą ir maršrutizatorių;
+- Wi-Fi signalo stiprumą;
+- ryšį su maršrutizatoriumi;
+- DNS serverius ir svetainių vardų vertimą;
+- ryšį su interneto serveriais;
+- HTTPS svetainės pasiekiamumą;
+- ar Windows nėra įjungtas tarpinis serveris, proxy.
+
+Svarbu:
+- Skriptas nieko nekeičia, nevalo DNS talpyklos ir neperkrauna adapterių.
+- Administratoriaus teisių paprastai nereikia.
+- Ataskaita išsaugoma aplanke Ataskaitos.
+- Wi-Fi pavadinimas, MAC adresai, vartotojo vardas ir kompiuterio pavadinimas ataskaitoje paslepiami.
+- Skriptas nematuoja atsisiuntimo greičio, nes tam reikėtų siųsti didesnį duomenų kiekį.
+- Jei internetas stringa tik kartais, diagnostiką paleiskite tuo metu, kai problema vyksta.
