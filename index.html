@@ -6,11 +6,11 @@
 <title>Skaitmeninė tvirtovė | Nemokami Windows įrankiai</title>
 <meta name="description" content="Paprasti lietuviški Windows patikros ir pagalbos skriptai: atnaujinimai, saugumas, internetas, ir diskas.">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="style.css?v=20261214b">
+<link rel="stylesheet" href="style.css?v=20261215">
 </head>
 <body>
 <header class="hero">
-  <nav><a class="brand" href="./"><img src="logo.png" alt=""> Skaitmeninė tvirtovė</a></nav>
+  <nav><a class="brand" href="./"><img src="logo.png" alt=""> Skaitmeninė tvirtovė</a><a href="#irankiai">Įrankiai</a><a href="#komandos">Komandos</a></nav>
 </header>
 <main>
   <section id="irankiai" class="section">
@@ -72,7 +72,24 @@
     </div>
     <p id="empty" class="empty" hidden>Tokio įrankio nerasta. Pabandykite kitą žodį.</p>
   </section>
+  <section id="komandos" class="section commands-section">
+    <h2>Komandos</h2>
+    <p class="commands-intro">Paspausk „Kopijuoti“ ir įklijuok komandą į Command Prompt arba PowerShell.</p>
+    <div class="grid">
+      <article class="card command-card">
+        <div class="card-top"><span class="icon" aria-hidden="true">🛠️</span><span class="tag">Taisymas</span></div>
+        <h3>Windows sistemos failų taisymas</h3>
+        <p>Paleisk Command Prompt arba PowerShell administratoriaus teisėmis. Komandas vykdyk paeiliui ir palauk, kol baigsis pirma.</p>
+        <p class="command-step">1 komanda</p>
+        <code class="command">DISM /Online /Cleanup-Image /RestoreHealth</code>
+        <button type="button" class="copy" data-copy="DISM /Online /Cleanup-Image /RestoreHealth">Kopijuoti</button>
+        <p class="command-step">2 komanda</p>
+        <code class="command">sfc /scannow</code>
+        <button type="button" class="copy" data-copy="sfc /scannow">Kopijuoti</button>
+      </article>
+    </div>
+  </section>
 </main>
-<script src="script.js?v=20261214"></script>
+<script src="script.js?v=20261215"></script>
 </body>
 </html>

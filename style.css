@@ -46,6 +46,12 @@ nav .brand{font-size:1.15rem;margin-right:auto;display:inline-flex;align-items:c
 .panel{background:#fff;border-radius:24px;margin-top:20px;margin-bottom:20px;box-shadow:0 10px 30px rgba(8,47,95,.10)}
 .warning{border-left:8px solid #f59e0b}
 code.command{display:block;overflow-wrap:anywhere;background:#0b2447;color:#e0f2fe;padding:14px 16px;border-radius:12px;font-size:.95rem}
+.commands-section{padding-top:0}
+.commands-intro{color:#33475e;margin:0}
+.command-card code.command{margin:0 0 10px}
+.command-step{font-weight:800;color:#075985!important;margin:18px 0 8px}
+.command-card .copy{align-self:flex-start;padding:10px 18px}
+.command-card .copy:hover{background:#e0f2fe}
 .empty{text-align:center;font-weight:700;padding:30px}
 footer{text-align:center;padding:42px 24px;background:#081c38;color:#dbeafe}
 footer a{color:#7dd3fc}
