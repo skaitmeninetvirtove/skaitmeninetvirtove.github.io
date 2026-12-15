@@ -106,11 +106,16 @@
         <button type="button" class="copy" data-copy="chkdsk C: /scan">Kopijuoti</button>
       </article>
       <article class="card command-card">
-        <div class="card-top"><span class="icon" aria-hidden="true">🔄</span><span class="tag">Patikra</span></div>
-        <h3>Programų atnaujinimų sąrašas</h3>
-        <p>Tik parodo, kurioms programoms yra atnaujinimų. Pats nieko neįdiegia.</p>
+        <div class="card-top"><span class="icon" aria-hidden="true">🔄</span><span class="tag">Atnaujinimas</span></div>
+        <h3>Programų atnaujinimai</h3>
+        <p>Pirma komanda tik parodo, kurioms programoms yra atnaujinimų. Antra komanda iškart atnaujina visas programas, kurioms yra atnaujinimų.</p>
+        <p class="command-step">Tik pažiūrėti</p>
         <code class="command">winget upgrade</code>
         <button type="button" class="copy" data-copy="winget upgrade">Kopijuoti</button>
+        <p class="command-step">Iškart atnaujinti visas</p>
+        <code class="command">winget upgrade --all</code>
+        <button type="button" class="copy" data-copy="winget upgrade --all">Kopijuoti</button>
+        <p>Prieš atnaujinant uždaryk svarbias programas. Atnaujinimo metu gali paprašyti patvirtinimo.</p>
       </article>
       <article class="card command-card">
         <div class="card-top"><span class="icon" aria-hidden="true">🔋</span><span class="tag">Ataskaita</span></div>
