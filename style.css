@@ -40,9 +40,7 @@ nav .brand{font-size:1.15rem;margin-right:auto;display:inline-flex;align-items:c
 .card details{margin-top:16px;color:#46617c}
 .card code{display:block;overflow-wrap:anywhere;background:#eff6ff;padding:10px;border-radius:10px;margin:10px 0;font-size:.78rem}
 .copy{border:1px solid #38bdf8;background:#fff;color:#075985;border-radius:999px;padding:7px 12px;font-weight:800;cursor:pointer}
-.backup-card{border:2px solid #f59e0b;background:#fffbeb}
-.backup-card .tag{background:#fef3c7;color:#92400e}
-.backup-warning{background:#fef3c7;border:1px solid #f59e0b;border-radius:12px;padding:12px 14px;color:#78350f!important;font-weight:600}
+.warning-box{background:#fef3c7;border:1px solid #f59e0b;border-radius:12px;padding:12px 14px;color:#78350f!important;font-weight:600}
 .panel{background:#fff;border-radius:24px;margin-top:20px;margin-bottom:20px;box-shadow:0 10px 30px rgba(8,47,95,.10)}
 .warning{border-left:8px solid #f59e0b}
 code.command{display:block;overflow-wrap:anywhere;background:#0b2447;color:#e0f2fe;padding:14px 16px;border-radius:12px;font-size:.95rem}
@@ -52,6 +50,14 @@ code.command{display:block;overflow-wrap:anywhere;background:#0b2447;color:#e0f2
 .command-step{font-weight:800;color:#075985!important;margin:18px 0 8px}
 .command-card .copy{align-self:flex-start;padding:10px 18px}
 .command-card .copy:hover{background:#e0f2fe}
+.commands-group{font-size:1.55rem;margin:48px 0 0}
+.commands-section .grid{margin-top:22px}
+.command-row{display:grid;gap:8px;margin-top:18px}
+.command-row span{font-weight:800;color:#075985}
+.command-row code.command{margin:0}
+.command-row .copy{justify-self:start}
+.warning-card{border:2px solid #f59e0b;background:#fffbeb}
+.warning-tag{background:#fef3c7!important;color:#92400e!important}
 .empty{text-align:center;font-weight:700;padding:30px}
 footer{text-align:center;padding:42px 24px;background:#081c38;color:#dbeafe}
 footer a{color:#7dd3fc}

@@ -6,7 +6,7 @@
 <title>Skaitmeninė tvirtovė | Nemokami Windows įrankiai</title>
 <meta name="description" content="Paprasti lietuviški Windows patikros ir pagalbos skriptai: atnaujinimai, saugumas, internetas, ir diskas.">
 <link rel="icon" type="image/png" href="favicon.png">
-<link rel="stylesheet" href="style.css?v=20261215">
+<link rel="stylesheet" href="style.css?v=20261215b">
 </head>
 <body>
 <header class="hero">
@@ -88,8 +88,80 @@
         <button type="button" class="copy" data-copy="sfc /scannow">Kopijuoti</button>
       </article>
     </div>
+
+    <h3 class="commands-group">Patikra ir smulkus taisymas</h3>
+    <div class="grid">
+      <article class="card command-card">
+        <div class="card-top"><span class="icon" aria-hidden="true">🌐</span><span class="tag">Tinklas</span></div>
+        <h3>DNS talpyklos išvalymas</h3>
+        <p>Išvalo DNS talpyklą, kai internetas yra, bet svetainės neatsidaro arba atsidaro ne taip.</p>
+        <code class="command">ipconfig /flushdns</code>
+        <button type="button" class="copy" data-copy="ipconfig /flushdns">Kopijuoti</button>
+      </article>
+      <article class="card command-card">
+        <div class="card-top"><span class="icon" aria-hidden="true">💾</span><span class="tag">Patikra</span></div>
+        <h3>C disko patikra</h3>
+        <p>Patikrina C diską neperkraunant kompiuterio. Tai patikra, ne pilnas taisymas. Paleisk administratoriaus teisėmis.</p>
+        <code class="command">chkdsk C: /scan</code>
+        <button type="button" class="copy" data-copy="chkdsk C: /scan">Kopijuoti</button>
+      </article>
+      <article class="card command-card">
+        <div class="card-top"><span class="icon" aria-hidden="true">🔄</span><span class="tag">Patikra</span></div>
+        <h3>Programų atnaujinimų sąrašas</h3>
+        <p>Tik parodo, kurioms programoms yra atnaujinimų. Pats nieko neįdiegia.</p>
+        <code class="command">winget upgrade</code>
+        <button type="button" class="copy" data-copy="winget upgrade">Kopijuoti</button>
+      </article>
+      <article class="card command-card">
+        <div class="card-top"><span class="icon" aria-hidden="true">🔋</span><span class="tag">Ataskaita</span></div>
+        <h3>Baterijos ataskaita</h3>
+        <p>Sukuria nešiojamojo kompiuterio baterijos ataskaitą tame aplanke, kuriame paleista komanda.</p>
+        <code class="command">powercfg /batteryreport</code>
+        <button type="button" class="copy" data-copy="powercfg /batteryreport">Kopijuoti</button>
+      </article>
+      <article class="card command-card">
+        <div class="card-top"><span class="icon" aria-hidden="true">🛍️</span><span class="tag">Taisymas</span></div>
+        <h3>Microsoft Store talpyklos išvalymas</h3>
+        <p>Išvalo Microsoft Store talpyklą, kai Store stringa arba nesiunčia programų.</p>
+        <code class="command">wsreset.exe</code>
+        <button type="button" class="copy" data-copy="wsreset.exe">Kopijuoti</button>
+      </article>
+      <article class="card command-card">
+        <div class="card-top"><span class="icon" aria-hidden="true">🔌</span><span class="tag">Patikra</span></div>
+        <h3>Aktyvūs ryšiai ir prievadai</h3>
+        <p>Parodo aktyvius ryšius, atidarytus prievadus ir programų PID numerius.</p>
+        <code class="command">netstat -ano</code>
+        <button type="button" class="copy" data-copy="netstat -ano">Kopijuoti</button>
+      </article>
+    </div>
+
+    <h3 class="commands-group">Greiti langų atidarymai</h3>
+    <div class="grid">
+      <article class="card command-card">
+        <div class="card-top"><span class="icon" aria-hidden="true">🪟</span><span class="tag">Langai</span></div>
+        <h3>Windows nustatymų langai</h3>
+        <p>Nusikopijuok komandą ir įklijuok į „Run“ langą su Windows + R arba į Command Prompt.</p>
+        <div class="command-row"><span>Tinklo adapteriai</span><code class="command">ncpa.cpl</code><button type="button" class="copy" data-copy="ncpa.cpl">Kopijuoti</button></div>
+        <div class="command-row"><span>Įrenginių tvarkytuvė</span><code class="command">devmgmt.msc</code><button type="button" class="copy" data-copy="devmgmt.msc">Kopijuoti</button></div>
+        <div class="command-row"><span>Diskų tvarkymas</span><code class="command">diskmgmt.msc</code><button type="button" class="copy" data-copy="diskmgmt.msc">Kopijuoti</button></div>
+        <div class="command-row"><span>Windows tarnybos</span><code class="command">services.msc</code><button type="button" class="copy" data-copy="services.msc">Kopijuoti</button></div>
+        <div class="command-row"><span>Įvykių peržiūra</span><code class="command">eventvwr.msc</code><button type="button" class="copy" data-copy="eventvwr.msc">Kopijuoti</button></div>
+      </article>
+
+      <article class="card command-card warning-card">
+        <div class="card-top"><span class="icon" aria-hidden="true">⚠️</span><span class="tag warning-tag">Atsargiai</span></div>
+        <h3>Stipresnis tinklo atstatymas</h3>
+        <p class="warning-box">Naudok tik kai tinklas rimtai sugedęs. Paleisk administratoriaus teisėmis, komandas vykdyk paeiliui, o paskui perkrauk kompiuterį. VPN ar specialūs tinklo nustatymai gali būti paveikti.</p>
+        <p class="command-step">1 komanda</p>
+        <code class="command">netsh winsock reset</code>
+        <button type="button" class="copy" data-copy="netsh winsock reset">Kopijuoti</button>
+        <p class="command-step">2 komanda</p>
+        <code class="command">netsh int ip reset</code>
+        <button type="button" class="copy" data-copy="netsh int ip reset">Kopijuoti</button>
+      </article>
+    </div>
   </section>
 </main>
-<script src="script.js?v=20261215"></script>
+<script src="script.js?v=20261215b"></script>
 </body>
 </html>
