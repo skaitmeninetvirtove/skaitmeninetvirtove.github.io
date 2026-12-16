@@ -1,0 +1,39 @@
+TVARKYKLIŲ PATIKRA IR ATNAUJINIMAS
+BIOS ir firmware atnaujinimai šiame skripte visiškai išimti.
+
+Kaip paleisti:
+1. Išarchyvuokite visus failus į vieną aplanką.
+2. Dukart spustelėkite Paleisti-Tvarkykles.bat.
+3. Patvirtinkite administratoriaus teisių langą.
+4. Palaukite, kol skriptas patikrins įrenginius ir Windows Update tvarkyklių atnaujinimus.
+5. Jei norite tik patikrinti, sąrašo pabaigoje tiesiog paspauskite Enter. Nieko nebus įrašyta.
+6. Jei norite įrašyti, pasirinkite numerius ir vėliau patvirtinkite žodžiu TAIP.
+7. Ataskaita bus išsaugota darbalaukyje pavadinimu Tvarkykliu-ataskaita-data.txt.
+
+Ką skriptas patikrina:
+- kompiuterio ir pagrindinės plokštės modelį;
+- BIOS ir Windows versijas;
+- įrenginius su klaidomis;
+- svarbiausias dabartines vaizdo, tinklo, garso ir Bluetooth tvarkykles;
+- Windows Update siūlomus paprastų tvarkyklių atnaujinimus.
+
+BIOS ir firmware:
+- Šie atnaujinimai į sąrašą neįtraukiami.
+- Jų negalima pasirinkti ir skriptas jų neįrašo.
+- Jei BIOS atnaujinimo tikrai reikia, jį darykite atskirai pagal kompiuterio gamintojo instrukciją.
+
+Spalvos:
+- Tekstas šviesiai pilkas, fonas tamsiai pilkas, kad mažiau vargintų akis.
+- Antraštės švelniai žalsvos, įspėjimai švelniai gintariniai, klaidos švelniai rausvos.
+
+Svarbu:
+- Winget tvarkyklėms nenaudojamas. Winget atnaujina programas.
+- Sena tvarkyklės data dar nereiškia, kad ją būtina atnaujinti.
+- Jei įrenginys veikia gerai, naujesnė tvarkyklė ne visada duoda naudos.
+- Prieš įrašymą skriptas bando sukurti sistemos atkūrimo tašką.
+- Neišjunkite kompiuterio, kol vyksta įrašymas.
+- Jei Windows Update nieko nepasiūlo, o įrenginys neveikia, tvarkyklės ieškokite tik gamintojo svetainėje pagal tikslų modelį.
+- Nenaudokite Driver Booster, DriverPack ir panašių programų.
+
+Skriptą galima atidaryti ir taisyti su Notepad:
+Tvarkykliu-Patikra-ir-Atnaujinimas.ps1
