@@ -62,3 +62,5 @@ code.command{display:block;overflow-wrap:anywhere;background:#0b2447;color:#e0f2
 footer{text-align:center;padding:42px 24px;background:#081c38;color:#dbeafe}
 footer a{color:#7dd3fc}
 @media(max-width:640px){.hero{padding:18px}.hero-inner{margin-top:42px}.section{padding:44px 18px}.search,.search input{width:100%;min-width:0}}
+
+.site-note{max-width:760px;margin:0;color:#33475e;font-size:1.05rem}
