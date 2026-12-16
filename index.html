@@ -95,6 +95,15 @@
         <p class="command-step">2 komanda</p>
         <code class="command">sfc /scannow</code>
         <button type="button" class="copy" data-copy="sfc /scannow">Kopijuoti</button>
+        <p class="command-step">Jei DISM nepavyksta per Windows Update</p>
+        <p>Windows ISO failą prijungti galima be papildomų programų: spustelėk .iso failą dešiniu pelės mygtuku ir pasirink <strong>Open with → Windows Explorer</strong>. Jei meniu trumpas, pirma pasirink <strong>Show more options</strong>. Tada skiltyje <strong>This PC</strong> atsiras virtualus DVD diskas, pavyzdžiui, D:. Jo aplanke <strong>sources</strong> pažiūrėk, ar yra install.wim, ar install.esd.</p>
+        <p class="command-step">Jei yra install.wim</p>
+        <code class="command">DISM /Online /Cleanup-Image /RestoreHealth /Source:WIM:D:\sources\install.wim:1 /LimitAccess</code>
+        <button type="button" class="copy" data-copy="DISM /Online /Cleanup-Image /RestoreHealth /Source:WIM:D:\sources\install.wim:1 /LimitAccess">Kopijuoti</button>
+        <p class="command-step">Jei yra install.esd</p>
+        <code class="command">DISM /Online /Cleanup-Image /RestoreHealth /Source:ESD:D:\sources\install.esd:1 /LimitAccess</code>
+        <button type="button" class="copy" data-copy="DISM /Online /Cleanup-Image /RestoreHealth /Source:ESD:D:\sources\install.esd:1 /LimitAccess">Kopijuoti</button>
+        <p>D: pakeisk į prijungto ISO disko raidę. Skaičius :1 yra Windows leidimo numeris ISO faile, jis turi atitikti kompiuteryje įdiegtą Windows leidimą. /LimitAccess reiškia, kad DISM nesikreips į internetą ir Windows Update, o taisymo failus ims tiesiai iš prijungto virtualaus disko.</p>
       </article>
     </div>
 
